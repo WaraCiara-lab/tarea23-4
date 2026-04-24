@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.cabeza{
+    background-color: #001524;
+    padding: 20px;
+
+}
+.cabeza h2{
+    color: #ffecd1;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+     display: flex;
+}
+.menu{
+    background-color: #ffecd1;
+    padding: 10px;
+    
+}
+.menu .navbar{
+    background-color: antiquewhite;
+    
+}
+.menu .navbar .offcanvas-header{
+    background-color: #001524;
+}
+.menu .navbar .offcanvas-body{
+    background-color: #15616d;
+}  
+.menu .navbar-brand{
+    color: black;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: left;
+}
+.section{
+    padding: 20px;
+    background-color: #15616d;
+}
+.section .carousel .d-block{
+    width: 100%;
+    height: 50px;
+    object-fit: cover;
+}
+.pie{
+    background-color: #001524;
+    height: 50px;
+    display: flex;
+
+}
+
+
+
+
